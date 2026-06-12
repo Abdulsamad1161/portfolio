@@ -1234,6 +1234,14 @@ a {
     word-break: break-all;
 }
 
+@media (max-width: 900px) {
+    .contact-links-grid {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+    }
+}
+
+
 /* Footer Section */
 .footer {
     border-top: 1px solid var(--border-color);
